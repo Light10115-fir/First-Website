@@ -1,0 +1,16 @@
+html {
+	background-image: url("../images/nature/purpleFlowers.jpg");
+}
+.intro
+{
+	color: black;
+	background-image: url("../images/text-bg/pinBoard1/Inside.png");
+	border: solid; 
+	border-image: url("../images/text-bg/pinBoard1/Border.png") 20 / 10px 20px/0.5rem round;
+}
+body
+{
+	width: 400px;
+	margin: auto;
+	padding: 0 20px 40px 20px;
+}
